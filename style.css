@@ -1,0 +1,188 @@
+/* =========================
+   Global Styles
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  color: #1f2933;
+  overflow-x: hidden;
+}
+
+/* =========================
+   Navbar
+========================= */
+.navbar {
+  background: linear-gradient(90deg, #0f172a, #020617);
+  animation: slideDown 0.8s ease-in-out;
+}
+
+.navbar-brand {
+  color: #facc15 !important;
+  letter-spacing: 1px;
+}
+
+.navbar .btn-warning {
+  background-color: #facc15;
+  border: none;
+  color: #020617;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.navbar .btn-warning:hover {
+  transform: scale(1.05);
+}
+
+.navbar .btn-outline-warning {
+  border-color: #facc15;
+  color: #facc15;
+}
+
+.navbar .btn-outline-warning:hover {
+  background-color: #facc15;
+  color: #020617;
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero {
+  min-height: 85vh;
+  background: linear-gradient(
+      rgba(2, 6, 23, 0.85),
+      rgba(2, 6, 23, 0.85)
+    ),
+    url("https://images.unsplash.com/photo-1554224154-22dec7ec8818")
+      center/cover no-repeat;
+  color: #fff;
+}
+
+.hero h1 {
+  animation: fadeSlideUp 1.2s ease forwards;
+}
+
+.hero p {
+  color: #e5e7eb;
+  animation: fadeSlideUp 1.5s ease forwards;
+}
+
+.hero .btn {
+  animation: fadeSlideUp 1.8s ease forwards;
+}
+
+/* =========================
+   Buttons
+========================= */
+.btn-gradient {
+  background: linear-gradient(135deg, #facc15, #f59e0b);
+  color: #020617;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 32px;
+  box-shadow: 0 10px 25px rgba(250, 204, 21, 0.35);
+  transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(250, 204, 21, 0.45);
+}
+
+/* =========================
+   Cards
+========================= */
+.card {
+  border-radius: 16px;
+  border: none;
+  background-color: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.35s ease;
+  animation: fadeIn 1s ease forwards;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   Forms
+========================= */
+.form-control {
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #facc15;
+  box-shadow: 0 0 0 0.15rem rgba(250, 204, 21, 0.3);
+}
+
+/* =========================
+   Tables
+========================= */
+.table thead {
+  background-color: #020617;
+  color: #fff;
+}
+
+.table tbody tr {
+  transition: background-color 0.3s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #fef9c3;
+}
+
+/* =========================
+   Footer
+========================= */
+.footer {
+  background-color: #020617;
+  color: #9ca3af;
+  font-size: 0.9rem;
+  animation: fadeIn 1.2s ease;
+}
+
+/* =========================
+   Animations
+========================= */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

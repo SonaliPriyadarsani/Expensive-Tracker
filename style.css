@@ -20,6 +20,11 @@ body {
 .navbar {
   background: linear-gradient(90deg, #0f172a, #020617);
   animation: slideDown 0.8s ease-in-out;
+  height: 60px;              
+    padding: 8px 30px;         
+    display: flex;
+    align-items: center;      
+    justify-content: space-between;
 }
 
 .navbar-brand {
@@ -31,7 +36,7 @@ body {
   background-color: #facc15;
   border: none;
   color: #020617;
-  font-weight: 600;
+  font-weight: 500;
   transition: all 0.3s ease;
 }
 
@@ -54,12 +59,17 @@ body {
 ========================= */
 .hero {
   min-height: 85vh;
-  background: linear-gradient(
+  background:
+    linear-gradient(
       rgba(2, 6, 23, 0.85),
       rgba(2, 6, 23, 0.85)
     ),
-    url("https://images.unsplash.com/photo-1554224154-22dec7ec8818")
-      center/cover no-repeat;
+    url("exp.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
   color: #fff;
 }
 
